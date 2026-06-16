@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "Connect Codex to Claude Code — Claude Code skill for OpenAI Codex CLI"
+description: "Claude Code skill that installs and wires the OpenAI Codex CLI plugin into Claude Code as a second AI agent for diff review, adversarial critique, and rescue tasks. Anthropic Claude + OpenAI Codex automation."
+plugins:
+  - jekyll-seo-tag
